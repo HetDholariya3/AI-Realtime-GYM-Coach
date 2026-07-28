@@ -39,7 +39,7 @@ class VideoProcessorClass(VideoProcessorBase):
         self._detectors = {
             "Squats": SquatDetector(),
             "Push-ups": PushUpDetector(),
-            "Bicep Curls (Dumbbell)": BicepsCurlDetector(),
+            "Biceps Curls (Dumbbell)": BicepsCurlDetector(),
             "Shoulder Press": ShoulderPressDetector(),
             "Lunges": LungesDetector()
         }
@@ -83,7 +83,7 @@ class VideoProcessorClass(VideoProcessorBase):
                 cv2.circle(
                     img,
                     (int(lm.x * w), int(lm.y * h)),
-                    8,
+                    7,
                     (255, 0, 0),
                     -1
                 )
