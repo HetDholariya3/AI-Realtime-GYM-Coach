@@ -67,7 +67,7 @@ class VoicePipeline:
 
         now = time.time()
 
-        is_major_issue = event in ["workout_started", "set_completed", "workout_complated"]
+        is_major_issue = event in ["workout_started", "set_completed", "workout_completed"]
 
         if not is_major_issue:
             if not issue:
@@ -83,10 +83,10 @@ class VoicePipeline:
 
         return voice, text
 
-    def autoplay_audio(audio_bytes):
-        if not audio_bytes:
-            return
+def autoplay_audio(audio_bytes):
+    if not audio_bytes:
+        return
 
-        st.markdown("<style>[data-testid='stAudio'] {display: none;}</style>", unsafe_allow_html=True)
+    st.markdown("<style>[data-testid='stAudio'] {display: none;}</style>", unsafe_allow_html=True)
 
-        st.audio(audio_bytes, format="audio/mp3", autoplay=True)
+    st.audio(audio_bytes, format="audio/mp3", autoplay=True)
