@@ -63,7 +63,7 @@ def main():
 
         st.divider()
 
-        st.subheader("Workout plan")
+        st.subheader("📋Workout plan")
 
         if not workout_started:
             plan_exercise = st.selectbox("Exercise", options=EXERCISE_OPTIONS, key="plan_exercise")
@@ -74,7 +74,7 @@ def main():
 
             st.markdown("")
 
-            start_session_button = st.button("Start Workout", width="stretch", key="start_session_button")
+            start_session_button = st.button("▶️Start Workout", width="stretch", key="start_session_button")
             st.divider()
 
             if start_session_button:
@@ -106,7 +106,7 @@ def main():
 
             st.info(f"**{exercise}** -- {sets} Sets / {reps} Reps")
 
-            end_session_button = st.button("End Workout", key="end_session_button", width="stretch")
+            end_session_button = st.button("🔲End Workout", key="end_session_button", width="stretch")
 
             if end_session_button:
                 st.session_state.workout_started = False
@@ -133,7 +133,7 @@ def main():
             sets_completed = st.session_state.get("sets_completed")
             target_sets = st.session_state.get("target_sets")
             
-            st.subheader("Progress")
+            st.subheader("📊Progress")
 
             st.metric("Total Reps", f"{total_reps}")
             st.metric("Current Set Reps", f"{current_set_reps} / {reps_per_set}")
