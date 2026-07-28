@@ -1,11 +1,22 @@
+# Environment
 .env
-.vscode
 
-
-*.pyc
-.DS_Store
-__pycache__
-
+# Virtual Environment
+.venv/
 venv/
 
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Build
 dist/
+
+# OS
+.DS_Store
+
+
+*.db
