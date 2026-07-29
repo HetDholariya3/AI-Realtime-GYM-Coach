@@ -1,22 +1,17 @@
-# Environment
-.env
-
-# Virtual Environment
-.venv/
-venv/
-
-# VS Code
-.vscode/
-
 # Python
 __pycache__/
 *.pyc
 
-# Build
-dist/
+# Virtual environment
+venv/
+.env/
 
-# OS
+# OS files
 .DS_Store
+Thumbs.db
 
+# Database
+Main App/data.db
 
-*.db
+# Logs
+*.log
